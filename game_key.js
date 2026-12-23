@@ -1,1 +1,1 @@
-window.HG_GAME_KEY = "93cfaeab8d966b8fc62aff600e376a8abe222b65c31abe4b6be5375f94db56e0";
+window.HG_GAME_KEY = "70eaef4e8c71684eb34f79c584faf43a7b78c0ba023bb74b1cef457580bc084d";
